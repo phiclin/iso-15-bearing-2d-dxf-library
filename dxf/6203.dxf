@@ -1,0 +1,274 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$INSBASE
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$EXTMIN
+ 10
+-20
+ 20
+-20
+ 30
+0
+  9
+$EXTMAX
+ 10
+42
+ 20
+20
+ 30
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+ 70
+1
+  0
+LTYPE
+  2
+CONTINUOUS
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+ 70
+3
+  0
+LAYER
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+FRONT
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+SECTION
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+CIRCLE
+  8
+FRONT
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+20
+  0
+CIRCLE
+  8
+FRONT
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+8.5
+  0
+LINE
+  8
+SECTION
+ 10
+30
+ 20
+8.5
+ 30
+0
+ 11
+42
+ 21
+8.5
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+42
+ 20
+8.5
+ 30
+0
+ 11
+42
+ 21
+20
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+42
+ 20
+20
+ 30
+0
+ 11
+30
+ 21
+20
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+30
+ 20
+20
+ 30
+0
+ 11
+30
+ 21
+8.5
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+30
+ 20
+-20
+ 30
+0
+ 11
+42
+ 21
+-20
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+42
+ 20
+-20
+ 30
+0
+ 11
+42
+ 21
+-8.5
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+42
+ 20
+-8.5
+ 30
+0
+ 11
+30
+ 21
+-8.5
+ 31
+0
+  0
+LINE
+  8
+SECTION
+ 10
+30
+ 20
+-8.5
+ 30
+0
+ 11
+30
+ 21
+-20
+ 31
+0
+  0
+ENDSEC
+  0
+EOF
